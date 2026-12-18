@@ -10,6 +10,10 @@ calendar: true
 
 ## Affiliated with EPFL<br/><br/>
 
+### CS460 - Systems for Data Management and Data Science (2026)
+
+I have again been head TA during the [Systems for Data Management and Data Science](https://edu.epfl.ch/coursebook/en/systems-for-data-management-and-data-science-CS-460) course given at EPFL during Spring 2026 where I coordinated several aspects of the course. Furthermore, I gave a lecture on collaborative applications.<br/><br/>
+
 ### CS460 - Systems for Data Management and Data Science (2025)
 
 I have been head TA during the [Systems for Data Management and Data Science](https://edu.epfl.ch/coursebook/en/systems-for-data-management-and-data-science-CS-460) course given at EPFL during Spring 2025 where I coordinated several aspects of the course. Furthermore, I gave a lecture on distributed key-value stores and the CAP theorem.<br/><br/>
