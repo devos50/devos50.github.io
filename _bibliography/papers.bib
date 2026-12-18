@@ -230,7 +230,7 @@ We present UniCon, a universal and scalable infrastructure for digital asset man
 
 @inproceedings{dhasade2024quickdrop,
   abbr={Middleware},
-  title={QuickDrop: Efficient Federated Unlearning by Integrated Dataset Distillation},
+  title={QuickDrop: Efficient Federated Unlearning via Synthetic Data Generation},
   author={Dhasade, Akash and Ding, Yaohong and Guo, Song and Kermarrec, Anne-marie and {de Vos}, Martijn and Wu, Leijie},
   booktitle={Proceedings of the 25th International Middleware Conference},
   year={2024},
@@ -274,7 +274,7 @@ We present UniCon, a universal and scalable infrastructure for digital asset man
 
 @inproceedings{biswas2024beyond,
   abbr={PETS},
-  title={Beyond Noise: Privacy-Preserving Decentralized Learning with Virtual Nodes},
+  title={Noiseless Privacy-Preserving Decentralized Learning},
   author={Biswas, Sayan and Even, Mathieu and Kermarrec, Anne-Marie and Massoulie, Laurent and Pires, Rafael and Sharma, Rishi and {de Vos}, Martijn},
   booktitle={Proceedings of the Privacy Enhancing Technologies Symposium},
   year={2025},
@@ -403,26 +403,24 @@ abbr={WWW},
   pdf={audits2_icml.pdf},
 }
 
-@article{sharma2025collaborative,
-  abbr={arXiv},
-  title={Collaborative Agentic AI Needs Interoperability Across Ecosystems},
+@inproceedings{sharma2025collaborative,
+  abbr={ICML},
+  title={Position: Collaborative Agentic AI Needs Interoperability Across Ecosystems},
   author={Sharma, Rishi and {de Vos}, Martijn and Chari, Pradyumna and Raskar, Ramesh and Kermarrec, Anne-Marie},
-  journal={arXiv preprint},
-  number={arXiv:2505.21550},
-  year={2025},
+  booktitle={Proceedings of the 43rd International Conference on Machine Learning},
+  year={2026},
   arxiv={2505.21550},
   abstract={Collaborative agentic AI is projected to transform entire industries by enabling AI-powered agents to autonomously perceive, plan, and act within digital environments. Yet, current solutions in this field are all built in isolation, and we are rapidly heading toward a landscape of fragmented, incompatible ecosystems. In this position paper, we argue that interoperability, achieved by the adoption of minimal standards, is essential to ensure open, secure, web-scale, and widely-adopted agentic ecosystems. To this end, we devise a minimal architectural foundation for collaborative agentic AI, named Web of Agents, which is composed of four components: agent-to-agent messaging, interaction interoperability, state management, and agent discovery. Web of Agents adopts existing standards and reuses existing infrastructure where possible. With Web of Agents, we take the first but critical step toward interoperable agentic systems and offer a pragmatic path forward before ecosystem fragmentation becomes the norm.}
   }
 
 @article{biswas2025practical,
-  abbr={arXiv},
+  abbr={TMLR},
   title={Practical and Private Hybrid ML Inference with Fully Homomorphic Encryption},
-  author={Biswas, Sayan and Chartier, Philippe and Dhasade, Akash and Jurien, Tom and Kerriou, David and Kerrmarec, Anne-Marie and Lemou, Mohammed and Tranie, Franklin and {de Vos}, Martijn and Vujasinovic, Milos},
-  journal={arXiv preprint},
-  number={arXiv:2509.01253},
-  year={2025},
-  arxiv={2509.01253v1},
-  abstract={In contemporary cloud-based services, protecting users' sensitive data and ensuring the confidentiality of the server's model are critical. Fully homomorphic encryption (FHE) enables inference directly on encrypted inputs, but its practicality is hindered by expensive bootstrapping and inefficient approximations of non-linear activations. We introduce Safhire, a hybrid inference framework that executes linear layers under encryption on the server while offloading non-linearities to the client in plaintext. This design eliminates bootstrapping, supports exact activations, and significantly reduces computation. To safeguard model confidentiality despite client access to intermediate outputs, Safhire applies randomized shuffling, which obfuscates intermediate values and makes it practically impossible to reconstruct the model. To further reduce latency, Safhire incorporates advanced optimizations such as fast ciphertext packing and partial extraction. Evaluations on multiple standard models and datasets show that Safhire achieves 1.5X - 10.5X lower inference latency than Orion, a state-of-the-art baseline, with manageable communication overhead and comparable accuracy, thereby establishing the practicality of hybrid FHE inference.},
+  author={Biswas, Sayan and Chartier, Philippe and Dhasade, Akash and Jurien, Tom and Kerriou, David and Kermarrec, Anne-Marie and Lemou, Mohammed and Tranie, Franklin and {de Vos}, Martijn and Vujasinovic, Milos},
+  journal={Transactions on Machine Learning Research},
+  year={2026},
+  arxiv={2509.01253},
+  abstract={In contemporary cloud-based services, protecting users' sensitive data and ensuring the confidentiality of the server's model are critical. Fully homomorphic encryption (FHE) enables inference directly on encrypted inputs, but its practicality is hindered by expensive bootstrapping and inefficient approximations of non-linear activations. We introduce Safhire, a hybrid inference framework that executes linear layers under encryption on the server while offloading non- linearities to the client in plaintext. This design eliminates bootstrapping, supports exact activations, and significantly reduces computation cost. To safeguard model confidentiality despite client access to intermediate outputs, Safhire applies randomized shuffling, which obfuscates intermediate values and makes it practically impossible for a client to reconstruct the model. To further reduce inference latency, Safhire incorporates advanced optimizations such as fast ciphertext packing and partial extraction. Evaluations on multiple standard models and datasets show that Safhire achieves up to 7.6x and 7.4x lower inference latency than Orion and Concrete-ML, respectively, which are two state-of-the-art FHE baselines, with manageable communication overhead and comparable accuracy. These results underline the practicality of our hybrid FHE inference scheme.},
 }
 
 @inproceedings{bergman2025middleware,
@@ -449,7 +447,7 @@ abbr={WWW},
 
 @inproceedings{guerraoui2026ragroute,
   abbr={DAIS},
-  title={Efficient Federated Search for Retrieval-Augmented Generation},
+  title={Efficient Federated Search for Retrieval-Augmented Generation using Lightweight Routing},
   author={Dhasade, Akash and Guerraoui, Rachid and Kermarrec, Anne-Marie and Petrescu, Diana and Pires, Rafael and Randl, Mathis and {de Vos}, Martijn},
   booktitle={Proceedings of the 26th International Conference on Distributed Applications and Interoperable Systems},
   year={2026},
@@ -569,5 +567,49 @@ abbr={WWW},
   author={Neague, Petru and Stokkink, Quinten and {de Vos}, Martijn and Pires, Rafael and Randl, Mathis and Kermarrec, Anne-Marie and Pouwelse, Johan},
   booktitle={Proceedings of the 27th International Middleware Conference},
   year={2026},
+  arxiv={2611.07928},
   abstract={Retrieval-augmented generation (RAG) is a standard approach to enhance the reliability of large language model (LLM) outputs by retrieving documents relevant to a query and supplying them in the LLM prompt. Today's RAG systems collect, index, and serve these documents from centralized stores. In practice, however, documents are owned by organizations, devices, and individuals who cannot or will not surrender custody of them to a central party, e.g., because of privacy, copyright or regulatory compliance. Existing modern decentralized retrieval techniques either reintroduce a coordinating authority, or rely on a global data structure that requires continuous network-wide coordination (e.g., DHTs). We present ZeroRAG, a decentralized routing layer for document retrieval in RAG that performs semantic query routing across an overlay of peers without global data structures or centralized orchestration. Documents remain with the peers that own them, and each peer keeps only lightweight local state: a bounded set of neighbor advertisements and a cache of recently routed queries. Using these, ZeroRAG steers each query through a best-first walk that progressively rewires the overlay toward semantically relevant neighbors, so recall improves over time as the network self-organizes. We evaluate ZeroRAG using three real-world workloads and two decentralized baselines. We find that ZeroRAG outperforms baselines in terms of recall and required network messages, approaches the recall and LLM answer accuracy of a centralized document store, self-heals after catastrophic peer failures, and scales to 100 000 peers.},
+}
+
+@inproceedings{biswas2027backdoor,
+  abbr={ICLR},
+  title={Backdoor Mitigation in Decentralized LLM Fine-Tuning},
+  author={Biswas, Sayan and Bourr{\'e}e, Jade Garcia and Guerraoui, Rachid and Jacovella, Maxime and Kermarrec, Anne-Marie and Peechara, Sathwika and {de Vos}, Martijn and Vujasinovic, Milos},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  arxiv={2609.37367},
+  abstract={Decentralized large language model (LLM) fine-tuning lets organizations collaboratively train a shared LLM on data they cannot pool, without a central coordinator. In every round, each node exchanges a trainable adapter with its neighbors over a communication graph, and then aggregates them. This setting, however, is vulnerable to propagated backdoors, which is a hidden behavior that lets a model perform normally on clean inputs but produce an attacker-chosen output whenever a secret trigger appears. We show that a single node poisoning its own model can backdoor adapters of nodes that have never seen a poisoned example, making them refuse prompts that contain a secret trigger. We present Chorus, a decentralized mechanism that lets each node detect and reject backdoored adapters from its neighbors before aggregation, without requiring shared validation data or any knowledge of the attacker's trigger or target. Chorus judges each adapter by its behavior, using the receiver's own adapter as a trusted reference. Crucially, no node in Chorus judges adapters alone: the receivers of each adapter update probe it independently, pool their findings in the neighborhood, and vote to make a decision. So a backdoor that slips past one receiver is still caught by the others. We evaluate the effectiveness of Chorus using two instruction-tuning datasets and LLM architectures, and against a state-of-the-art baseline. Chorus cuts the average attack success rate (ASR) of the attacker's neighbors from 48-63% to at most 2.2%, within 0.6 percentage points of an omniscient oracle that knows the exact malicious nodes. Even the worst-affected honest node never exceeds 10% ASR, the same bound as the oracle, against up to 78% without defense. This all comes at a negligible communication overhead.}
+}
+
+@article{biswas2026robust,
+  abbr={arXiv},
+  title={Robust Decentralized Fairness Auditing},
+  author={Biswas, Sayan and Bourr{\'e}e, Jade Garcia and Kermarrec, Anne-Marie and Palak Palak and {de Vos}, Martijn},
+  journal={arXiv preprint},
+  number={arXiv:2610.10199},
+  year={2026},
+  arxiv={2610.10199},
+  abstract={Emerging legislation requires large language models (LLMs) to be audited for compliance with regulatory standards, particularly fairness. Such black-box audits typically assume a single auditor with access to a large, representative set of queries. In practice, it can be difficult for an auditor to obtain such a query set, but multiple auditors can together cover the relevant demographic groups by auditing the LLM collaboratively with their individual query sets. However, relying on multiple auditors raises a fundamental trust problem, as they may act on behalf of the LLM provider to portray a misleading appearance of fairness, i.e., fairwashing. We propose Auditopus, a novel approach for robust decentralized fairness auditing. In Auditopus, auditing proceeds in rounds without a central server. In each round, every auditor issues a fixed number of queries to the LLM, and sends only cumulative statistics vectors of its query results to other auditors instead of sensitive queries in clear. The fairness of the audited LLM is then estimated by aggregating all the vectors. We show theoretically and empirically that even a single adversarial auditor in the network can steer this estimate by fabricating the vectors it sends, making an unfair LLM appear fair. To address this threat, Auditopus has each honest auditor locally down-weight any auditor whose cumulative statistics vectors are statistically inconsistent with previous ones. We implement Auditopus and compare it to robust aggregation baselines on two datasets with two pre-trained LLMs. Against an attacker that optimizes the vectors it sends to make the LLM appear fair, Auditopus reduces audit error by up to 78% on average relative to no defense and at least 62% relative to the robust aggregation baselines. Even when 49% of the auditors are adversarial, Auditopus never lets a very unfair or moderately unfair LLM pass as fair.}
+}
+
+@article{burgelin2026end,
+  abbr={arXiv},
+  title={The End of Consensus Research?},
+  author={Burgelin, Cl{\'e}ment and Guerraoui, Rachid and Hong, Zicong and Hu, Yinan and Kermarrec, Anne-Marie and Pires, Rafael and Veski, Rasmus Moorits and {de Vos}, Martijn},
+  journal={arXiv preprint},
+  number={arXiv:2610.30114},
+  year={2026},
+  arxiv={2610.30114},
+  abstract={Consensus is a fundamental problem in distributed computing and at the core of state machine replication (SMR). Despite decades of active human research, discovering practical low-latency solutions to the problem is still open, as it requires combining protocol knowledge, correctness reasoning, implementation, and experimental evaluation. We report on how AI helped us discover A-greement, a new consensus protocol for geo-replicated state machines that significantly outperforms state-of-the-art solutions. Averaged across six deployments with 5 or 9 replicas, A-greement reduces the mean latency of a geo-distributed key-value store over the fastest baseline by 12.2% and 33.3% on write-heavy and read-heavy workloads, respectively, and matches the fastest baseline on read-only workloads. A-greement combines lease-authorized local reads, direct client learning for leader-ordered writes, and a fast fixed-quorum per-key write path, selected according to network topology and workload. At the heart of our discovery lies AI-greement, an agent harness for the "autonomous" discovery, implementation, experimentation, and verification of candidate protocols. AI-greement integrates (1) a concept-oriented protocol knowledge base, (2) a modular implementation skeleton, and (3) a Lean-based verification framework with reusable safety definitions, reference specifications, and proofs. AI-greement is of independent interest: its Lean formalization uncovers several previously unreported vulnerabilities in existing consensus protocols, and it provides guidelines on how domain-specific harnesses can turn general-purpose coding agents into effective tools for (distributed) computing research. Yet we argue that human consensus experts remain essential before, during, and after the search: agents reshape the researcher's role rather than end consensus research.}
+}
+
+@article{balmau2026harvesting,
+  abbr={arXiv},
+  title={Harvesting Expert-Parallel Bubbles for Fine-Tuning},
+  author={Balmau, Oana and Banka, Saurav and Chen, Jiaxuan and Kermarrec, Anne-Marie and Prabhu, Ramya Narasimha and Pires, Rafael and Randl, Mathis and {de Vos}, Martijn},
+  journal={arXiv preprint},
+  number={arXiv:2611.24496},
+  year={2026},
+  arxiv={2611.24496},
+  abstract={GPUs are expensive, yet latency-critical large language model (LLM) inference leaves part of them idle. Colocation reclaims this capacity by running best-effort work, such as fine-tuning, alongside serving. Many leading LLMs now use a Mixture-of-Experts (MoE) architecture, which adds a new source of idle time. Under expert parallelism, MoE experts are spread across GPUs, and because the router sends uneven numbers of tokens to each GPU, lightly loaded GPUs wait for the most loaded one. Even after applying load balancing solutions, such bubbles still take 8--13% of prefill time. We present BubbleTea, the first colocation system that leverages expert-parallel bubbles for fine-tuning. Unlike existing colocation systems, which make one scheduling decision for all GPUs per forward pass, BubbleTea predicts each GPU's bubble at every layer from the router's token assignment, and fills it with short chunks of fine-tuning work that reuse the weights already loaded for serving. We also introduce compiler passes that automatically derive these chunks from the served LLM as-is, without porting each model architecture to a separate training engine. Our evaluation on three MoE models, served on four A100 GPUs, shows that fine-tuning throughput with BubbleTea is 1.9--6.2$\times$ faster than with LLMStation, a state-of-the-art colocation system. BubbleTea keeps p90 inference latency within 10% of serving alone in 50 of 63 workloads, compared to 44 for LLMStation. On bursty production traces, BubbleTea trains 3.3$\times$ faster than LLMStation and 14$\times$ faster than a stock trainer colocated under CUDA MPS, with p90 inference latency staying within 7% of serving alone.}
 }
